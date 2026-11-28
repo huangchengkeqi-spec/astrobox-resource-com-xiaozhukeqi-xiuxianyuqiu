@@ -1,0 +1,37 @@
+{
+  "item": {
+    "id": "com.xiaozhukeqi.xiuxianyuqiu",
+    "restype": "quick_app",
+    "name": "休闲羽球",
+    "description": "🏸 《休闲羽球》——随时来一场畅快的羽球对决！（点左右空白处移动）（游戏/意见 交流群qq：1135837423）\n\n想练习球技，还是挑战强劲对手？在《休闲羽球》中，你可以从轻松练习开始，逐步提升实力，体验紧张又有趣的羽毛球比赛！(ง •̀_•́)ง\n\n🎮 多种玩法，自由选择\n自由练习、职业生涯、高手挑战，各有不同乐趣。想放松挥拍，还是认真拼一场，由你决定！\n\n🏸 丰富球路，见招拆招\n高远球、杀球等多种击球方式，让每个回合都充满变化。观察来球、调整站位，把球漂亮地回过去！\n\n🚀 专项训练，磨练球技\n练习跳杀、高远球和接杀，在一次次挥拍中熟悉节奏，挑战更精彩的回合。\n\n🏆 职业赛事，逐步成长\n参加赛事、积累成长点，提升球员的步速与力量，一步步向更高目标出发！\n\n🔥 世界高手，等你挑战\n面对各具球风的高手，展开 21 分制、三局两胜的对决。稳住节奏，争取拿下每一分！\n\n🌟 收集成就，记录进步\n游戏设有 20 项成就，还有挑战记录和冠军图鉴，记录你的每一次突破与精彩时刻。\n\n准备好了吗？拿起球拍，上场开打！🏸✨，流畅运行无压力，打高端局刚开始会有小小卡顿但是越打越流畅",
+    "preview": [
+      "media/01-first-serve.jpg",
+      "media/02-modes.jpg",
+      "media/03-practice.jpg",
+      "media/04-career.jpg",
+      "media/05-growth.jpg",
+      "media/06-challenges.jpg",
+      "media/07-achievements.jpg",
+      "media/08-tournaments.jpg",
+      "media/09-masters.jpg",
+      "media/10-jump-smash.jpg"
+    ],
+    "icon": "media/休闲羽球_游戏图标_192.png",
+    "cover": "media/BCE9B2BEE783B7E7BFAEE4A09B-BE_500KB.jpg",
+    "author": [
+      {
+        "name": "xiaozhukeqi",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10p": {
+      "version": "1.38.0",
+      "file_name": "downloads/com.xiaozhukeqi.xiuxianyuqiu.release.1.38.0.rpk",
+      "versionCode": 40
+    }
+  },
+  "ext": {}
+}
